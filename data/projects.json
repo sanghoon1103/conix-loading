@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "company": "CONIX",
+    "version": "0.1-public",
+    "updatedAt": "2026-07-01",
+    "publishingRule": "public 항목만 포함한 운영용 데이터"
+  },
+  "projects": [
+    {
+      "id": "P001",
+      "slug": "reclaimed-land-agriculture-rnd-strategy",
+      "featured": true,
+      "visibility": "public",
+      "status": "completed",
+      "period": { "label": "2026.04–2026.06" },
+      "client": "농촌진흥청 국립식량과학원",
+      "titleKo": "첨단기반 간척농지 다각화 및 신소득 사업 발굴을 위한 연구",
+      "titleEn": "Advanced Reclaimed Farmland Diversification and New Income R&D Planning",
+      "category": ["공공 R&D", "농업전략", "기술기획"],
+      "summary": "간척지 농업의 환경·정책 변화와 기존 연구성과를 종합 분석하고, 새만금 농생명용지의 공간·순환구조를 기반으로 중장기 R&D 전략과 공동연구사업 실행안을 설계한 연구기획 프로젝트입니다.",
+      "scope": ["환경·정책 및 미래 패러다임 분석", "2008–2025년 간척지 R&D 과제 분석과 기술공백 진단", "용지별 R&D 수요 및 6대 순환체계 설계", "5대 중장기 전략과 핵심기술 포트폴리오 수립", "공동연구사업 세부과제·예산·로드맵 설계"],
+      "outcomes": ["R&D 과제 243개 분석", "6대 순환모델 설계", "5대 중장기 R&D 전략", "20개 전략과제 및 28개 세부과제", "5년·800억 원 규모 통합사업안"],
+      "tags": ["간척지", "새만금", "R&D 포트폴리오", "순환모델", "사업기획"],
+      "detailEnabled": true
+    }
+  ],
+  "solutions": [
+    {"id":"S001","slug":"global-agriculture-challenge-dashboard","visibility":"public","titleKo":"글로벌 농업난제 평가 대시보드","summary":"권역별 농업난제를 근거자료, 파급력, 현장접근성, 국제협력성, 차별성 기준으로 평가하고 우선순위를 시각화하는 인터랙티브 분석도구입니다.","tags":["Evidence Dashboard","우선순위","포지셔닝 맵","글로벌 농업"]},
+    {"id":"S002","slug":"reclaimed-land-cycle-analysis","visibility":"public","titleKo":"간척지 농업 6대 순환 통합분석 프로그램","summary":"물·작물자원·에너지·탄소·생태·데이터AI의 흐름과 상호작용을 공간계획 및 R&D 과제로 연결하는 통합분석 프로그램입니다.","tags":["순환분석","새만금","시스템 모델","R&D 기획"]},
+    {"id":"S003","slug":"research-document-publisher","visibility":"public","titleKo":"연구·제안서 디지털 퍼블리싱 시스템","summary":"마크다운 기반 콘텐츠를 A4 인쇄용 HTML, 보고서, 발표자료 구조로 변환하고 표·페이지·스타일을 편집할 수 있도록 설계한 문서 제작도구입니다.","tags":["Markdown","HTML","보고서 자동화","디지털 퍼블리싱"]},
+    {"id":"S004","slug":"country-strategy-map","visibility":"public","titleKo":"국가·권역별 전략지도 및 포지셔닝 도구","summary":"대륙·국가별 데이터를 색상, 점수, 필터, 포지셔닝 맵으로 표현해 대상국 선정과 전략 비교를 지원하는 인터랙티브 시각화 도구입니다.","tags":["세계지도","국가선정","전략분석","데이터 시각화"]}
+  ]
+}
